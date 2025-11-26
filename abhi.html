@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Website</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙 Dark / ☀ Light</button>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <p>Hi, I am Oinam Abhinash Singh</p>
+</header>
+
+<div class="container">
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Oinam Abhinash Singh. I am from Kyamgei Khoirom Leikai. This is my personal website created using HTML, CSS, and a bit of JavaScript in VS Code.</p>
+    </section>
+
+    <section class="photos">
+        <h2>My Photos</h2>
+
+        <div class="gallery">
+            <img src="images/Ashalata.jpg" alt="Photo 1" width="200" height="300">
+            <img src="images/photo1.jpg" alt="Photo 2" width="200" height="300">
+            <img src="images/Wallpaper.jpg" alt="Photo 3" width="300" height="300">
+        </div>
+
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+
+        <form action="https://formsubmit.co/oinamkhelen@gmail.com" method="post">
+            <label>Name:</label><br>
+            <input type="text" name="name" required><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br>
+
+            <label>Message:</label><br>
+            <textarea name="message" rows="5" required></textarea><br>
+
+            <button type="submit">Send Message</button>
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+        </form>
+    </section>
+
+    <section class="social">
+        <h2>Follow Me</h2>
+        <ul style="list-style:none; padding:0;">
+            <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+            <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+            <li><a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://youtube.com/@abh891?si=ZHz4ae7OvooNj3iE"><i class="fab fa-youtube"></i> Youtube</a></li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
